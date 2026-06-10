@@ -1,0 +1,3 @@
+LangGraph is a framework for building stateful AI workflows.
+It supports nodes, edges, conditional routing, persistence, streaming, and human-in-the-loop workflows.
+RAG means Retrieval Augmented Generation. In RAG, relevant documents are retrieved first, then the LLM uses that context to answer the user.

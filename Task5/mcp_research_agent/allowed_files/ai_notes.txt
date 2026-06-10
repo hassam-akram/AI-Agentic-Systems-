@@ -1,0 +1,4 @@
+Artificial intelligence helps systems perform tasks that normally require human intelligence.
+Examples include summarization, question answering, classification, planning, and tool use.
+
+AI agents can use tools to search, read files, call APIs, and make decisions step by step.

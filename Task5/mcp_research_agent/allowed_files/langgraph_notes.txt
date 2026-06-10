@@ -1,0 +1,4 @@
+LangGraph is useful for building stateful and controllable AI workflows.
+It supports nodes, edges, conditional routing, loops, persistence, streaming, and human-in-the-loop patterns.
+
+LangGraph agents can use external tools and can be combined with MCP tools through langchain-mcp-adapters.

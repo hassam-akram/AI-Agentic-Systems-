@@ -1,0 +1,14 @@
+
+[2026-06-06 07:30:57]
+
+USER:
+hi
+
+SOURCES:
+sample.txt
+
+ASSISTANT:
+Hello. It's nice to meet you. I'm here to help with any questions or topics you'd like to discuss. Is there something specific on your mind, or would you like to chat about LangGraph, RAG, or AI workflows?
+
+================================================================================
+

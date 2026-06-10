@@ -1,0 +1,109 @@
+Topic 2: Blockchain
+
+1. Introduction
+
+Blockchain is a digital technology used to store information in a secure, transparent, and tamper-resistant way. It is best known because of cryptocurrencies such as Bitcoin, but blockchain is not only about cryptocurrency. It can also be used in banking, supply chains, health care, identity management, voting systems, and smart contracts.
+
+The word blockchain is made from two words: block and chain. A block stores a group of records or transactions. These blocks are connected with each other in a chain-like structure. Once data is added to the chain, changing it becomes very difficult because every block is linked to the previous block.
+
+2. Meaning of Blockchain
+
+A blockchain is a shared digital ledger. A ledger is a record book, and digital means it exists on computers. Instead of storing the record in one central computer, blockchain stores copies on many computers in a network. These computers are usually called nodes.
+
+Because many nodes keep the same record, no single person or company can easily change the information secretly. This makes blockchain useful where trust, transparency, and security are important.
+
+3. How Blockchain Works
+
+A simple blockchain process works like this:
+
+- A user requests a transaction or record entry.
+- The transaction is shared with the network.
+- Network nodes check whether the transaction is valid.
+- Valid transactions are grouped together into a block.
+- The new block is connected to the previous block using a cryptographic hash.
+- The updated blockchain is shared with all nodes in the network.
+
+A hash is like a digital fingerprint of data. Even a small change in the data creates a different hash. This helps the network detect tampering.
+
+4. Important Features of Blockchain
+
+Decentralization:
+Blockchain does not depend on only one central authority. Data is shared across many computers.
+
+Transparency:
+In many blockchain networks, transactions can be viewed by participants. This creates trust and accountability.
+
+Security:
+Blockchain uses cryptography to protect records and make unauthorized changes difficult.
+
+Immutability:
+After data is written into a blockchain, it is very hard to change or delete it.
+
+Consensus:
+Network participants follow rules to agree on which transactions are valid. This agreement process is called consensus.
+
+5. Types of Blockchain
+
+Public Blockchain:
+Anyone can join, read, and participate. Bitcoin and Ethereum are common examples.
+
+Private Blockchain:
+Only selected people or organizations can access it. It is often used by companies.
+
+Consortium Blockchain:
+A group of organizations controls the network together. It is useful for banks, supply chains, and business groups.
+
+Hybrid Blockchain:
+It combines features of public and private blockchains.
+
+6. Smart Contracts
+
+A smart contract is a program stored on a blockchain that runs automatically when certain conditions are met. For example, a smart contract can release payment when a delivery is confirmed. This reduces the need for middlemen and makes processes faster.
+
+Smart contracts are useful in finance, insurance, supply chains, real estate, and digital identity systems.
+
+7. Applications of Blockchain
+
+Cryptocurrency:
+Blockchain is used to record digital currency transactions such as Bitcoin.
+
+Banking and Payments:
+It can make money transfers faster, cheaper, and more transparent.
+
+Supply Chain Management:
+Companies can track products from manufacturing to delivery.
+
+Health Care:
+Patient records can be stored and shared securely with permission.
+
+Voting Systems:
+Blockchain can help create transparent and tamper-resistant voting records.
+
+Digital Identity:
+People can control their identity records more securely.
+
+8. Advantages of Blockchain
+
+- It increases trust because records are shared and verified.
+- It improves security through cryptography.
+- It reduces the need for middlemen in many processes.
+- It creates transparent records for auditing.
+- It can make transactions faster in some systems.
+
+9. Limitations of Blockchain
+
+Blockchain also has challenges. Some blockchain systems use a lot of energy. Transactions may be slower than traditional databases in certain cases. The technology can be complex for beginners. Laws and regulations are still developing in many countries. Also, mistakes in smart contracts can be difficult to fix after deployment.
+
+10. Blockchain vs Traditional Database
+
+A traditional database is usually controlled by one organization. It is faster and easier for normal business applications. A blockchain is shared across a network and is better when multiple parties need trust without depending on one central authority.
+
+In simple words, use a database when one trusted organization controls the data. Use blockchain when many parties need a shared, secure, and difficult-to-change record.
+
+11. Future of Blockchain
+
+The future of blockchain may include better digital payments, secure identity systems, transparent supply chains, tokenized assets, and improved smart contracts. As the technology becomes easier and more efficient, more industries may adopt it for trust-based digital systems.
+
+12. Conclusion
+
+Blockchain is a secure and transparent way to store digital records across a network of computers. It is useful because it reduces dependency on one central authority and makes records difficult to change. Although blockchain has challenges such as complexity, energy use, and regulation, it remains an important technology for the future. In simple words, blockchain is a trusted digital record book that many people can verify but no one can easily change secretly.

@@ -1,0 +1,22 @@
+[
+    {
+        "title": "LangGraph Overview",
+        "url": "https://langchain-ai.github.io/langgraph/",
+        "snippet": "LangGraph is used to build stateful, multi-step AI agents and workflows with nodes, edges, state, persistence, and streaming."
+    },
+    {
+        "title": "Model Context Protocol Introduction",
+        "url": "https://modelcontextprotocol.io/",
+        "snippet": "MCP is a standard protocol that connects LLM applications to external tools, resources, and prompt templates."
+    },
+    {
+        "title": "Retrieval Augmented Generation",
+        "url": "https://example.com/rag-guide",
+        "snippet": "RAG combines information retrieval with language generation. It retrieves relevant context first, then the LLM uses that context to answer."
+    },
+    {
+        "title": "Groq API for Fast LLM Inference",
+        "url": "https://groq.com/",
+        "snippet": "Groq provides fast inference for large language models and can be used through LangChain's ChatGroq integration."
+    }
+]

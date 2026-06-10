@@ -1,0 +1,11 @@
+LangGraph is a framework for building stateful AI workflows and agents.
+It supports nodes, edges, shared state, conditional routing, persistence, streaming, interrupts, and multi-agent systems.
+
+RAG means Retrieval Augmented Generation.
+A RAG pipeline loads documents, chunks them, embeds the chunks, stores them in a vector database, retrieves relevant chunks, and uses an LLM to generate grounded answers.
+
+Safety guardrails help block unsafe, off-topic, or prompt-injection style requests.
+LangSmith helps developers observe and debug LangChain and LangGraph applications using traces, runs, metadata, and tags.
+
+MCP means Model Context Protocol.
+It allows AI applications to use external tools through a standard interface.

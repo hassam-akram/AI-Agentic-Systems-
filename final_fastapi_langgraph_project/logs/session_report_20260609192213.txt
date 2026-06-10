@@ -1,0 +1,221 @@
+FASTAPI LANGGRAPH MULTI-AGENT SESSION REPORT
+================================================================================
+Generated At: 2026-06-09 12:24:22
+
+================================================================================
+Time: 2026-06-09 12:22:44
+Question: hi
+Input Safety: pass
+Input Reason: Question appears document-related. Similarity score: 0.354
+Output Safety: flag
+Output Reason: Low grounding score: 17.24%
+Sources: sample.txt
+
+Answer:
+⚠️ Warning: This answer may not be fully grounded in the retrieved chunks.
+
+<think>
+Okay, the user said "hi", which is pretty vague. I need to respond appropriately. Let me check the retrieved chunks to see if there's any relevant information.
+
+Looking at Chunk 1 from sample.txt, it explains LangGraph, RAG, safety guardrails, LangSmith, and MCP. The user's message doesn't mention any of these topics, so there's no need to include them unless they're relevant. Since the user just said "hi", a greeting, the best response is to acknowledge their greeting and offer assistance. There's no specific information in the chunks that needs to be cited here. The rules say to use only retrieved chunks, but since the user's message doesn't require any of that info, I should just respond politely. No need to overcomplicate it.
+</think>
+
+Hello! How can I assist you today?
+
+Trace:
+[2026-06-09 12:22:40] Supervisor routed to Safety Agent for input check.
+[2026-06-09 12:22:40] Safety passed input: Question appears document-related. Similarity score: 0.354
+[2026-06-09 12:22:40] Supervisor routed to Retriever Agent.
+[2026-06-09 12:22:40] Retriever Agent started parallel retrieval.
+[2026-06-09 12:22:40] Keyword retriever completed.
+[2026-06-09 12:22:40] Vector retriever completed.
+[2026-06-09 12:22:40] Retriever merged 1 chunks.
+[2026-06-09 12:22:40] Supervisor routed to Analyst Agent.
+[2026-06-09 12:22:43] Analyst Agent completed.
+
+MCP Stats:
+[{'type': 'text', 'text': '{\n  "word_count": 103,\n  "character_count": 727,\n  "number_count": 0,\n  "numbers_found": []\n}', 'id': 'lc_b71fa999-3803-40c7-9aac-1530699dade4'}]
+
+Analysis:
+<think>
+Okay, let's start by understanding the user's query. They said "hi", which is pretty vague. But since I'm the Analyst Agent, I need to look at the retrieved chunks to provide a structured analysis.
+
+First, I'll check the chunks provided. Chunk 1 from sample.txt has a score of 0.3537 using the vector method. The text explains LangGraph, RAG, safety guardrails, LangSmith, and MCP. The user probably wants a summary of these points.
+
+I need to make sure I don't add any extra information beyond what's in the chunks. The user asked for a concise structured analysis, so I should break down each component mentioned. Let's list each term and its definition from the text.
+
+LangGraph is a framework for stateful AI workflows and agents with specific features. RAG is a pipeline process. Safety guardrails are about blocking unsafe requests. LangSmith is for observing and debugging applications. MCP is the Model Context Protocol for using external tools.
+
+Also, there's the MCP text statistics part. It has word count, character count, etc. I should include that as part of the analysis too.
+
+I need to structure this clearly. Maybe start with the main components, then the statistics. Use bullet points for clarity. Make sure each point is concise and only includes the facts from the chunk. Avoid any markdown formatting as per the instructions. Check that I'm not inventing any facts beyond what's provided. Alright, that should cover it.
+</think>
+
+**Structured Analysis of Retrieved Chunk:**  
+
+1. **LangGraph**  
+   - A framework for building stateful AI workflows and agents.  
+   - Features: Nodes, edges, shared state, conditional routing, persistence, streaming, interrupts, and multi-agent systems.  
+
+2. **RAG (Retrieval Augmented Generation)**  
+   - Pipeline steps: Load documents → Chunk → Embed → Store in vector database → Retrieve relevant chunks → Use LLM to generate grounded answers.  
+
+3. **Safety Guardrails**  
+   - Purpose: Block unsafe, off-topic, or prompt-injection style requests.  
+
+4. **LangSmith**  
+   - Tool for observing and debugging LangChain/LangGraph applications.  
+   - Uses traces, runs, metadata, and tags.  
+
+5. **MCP (Model Context Protocol)**  
+   - Enables AI applications to use external tools via a standardized interface.  
+
+6. **MCP Text Statistics**  
+   - Word count: 103  
+   - Character count: 727  
+   - Number count: 0  
+   - Numbers found: None  
+
+**Source Metadata:**  
+- File: `sample.txt`  
+- Retrieval score: 0.3537 (vector method)  
+- No additional context or claims beyond explicitly stated facts.
+[2026-06-09 12:22:43] Supervisor routed to Writer Agent.
+[2026-06-09 12:22:43] Writer Agent created draft answer.
+[2026-06-09 12:22:43] Supervisor routed to Safety Agent for output check.
+[2026-06-09 12:22:43] Output safety decision: flag. Low grounding score: 15.38%
+[2026-06-09 12:22:43] Supervisor requested one rewrite after output flag.
+[2026-06-09 12:22:44] Writer Agent created draft answer.
+[2026-06-09 12:22:44] Supervisor routed to Safety Agent for output check.
+[2026-06-09 12:22:44] Output safety decision: flag. Low grounding score: 17.24%
+[2026-06-09 12:22:44] Supervisor finalized workflow.
+[2026-06-09 12:22:44] Finalize saved answer and updated short-term memory.
+
+================================================================================
+Time: 2026-06-09 12:23:55
+Question: what is blackchain
+Input Safety: pass
+Input Reason: Question appears document-related. Similarity score: 0.360
+Output Safety: flag
+Output Reason: Low grounding score: 17.65%
+Sources: sample.txt
+
+Answer:
+⚠️ Warning: This answer may not be fully grounded in the retrieved chunks.
+
+<think>
+Okay, let's see. The user is asking about "blackchain." I need to check the retrieved chunks to see if there's any information on that.
+
+Looking at the chunks provided, the first one is from sample.txt. The text there talks about LangGraph, RAG, safety guardrails, LangSmith, and MCP. There's no mention of "blackchain" anywhere in that chunk. The other chunks aren't listed, but since the user only provided one chunk, I can't check further. 
+
+Since "blackchain" isn't mentioned in the available chunks, I should inform the user that there's no information on it in the retrieved data. I need to make sure not to make up anything or assume what "blackchain" might be. The answer should strictly state that the term isn't found in the provided sources.
+</think>
+
+The term "blackchain" is not mentioned or defined in the retrieved chunks from the provided source file **sample.txt**. The available context discusses AI/ML frameworks like LangGraph, RAG, and MCP, but no information about "blackchain" is found. 
+
+If this is a typo or refers to another concept (e.g., "blockchain"), the retrieved data still does not address it. Further sources would be required to clarify.
+
+Trace:
+[2026-06-09 12:22:40] Supervisor routed to Safety Agent for input check.
+[2026-06-09 12:22:40] Safety passed input: Question appears document-related. Similarity score: 0.354
+[2026-06-09 12:22:40] Supervisor routed to Retriever Agent.
+[2026-06-09 12:22:40] Retriever Agent started parallel retrieval.
+[2026-06-09 12:22:40] Keyword retriever completed.
+[2026-06-09 12:22:40] Vector retriever completed.
+[2026-06-09 12:22:40] Retriever merged 1 chunks.
+[2026-06-09 12:22:40] Supervisor routed to Analyst Agent.
+[2026-06-09 12:22:43] Analyst Agent completed.
+
+MCP Stats:
+[{'type': 'text', 'text': '{\n  "word_count": 103,\n  "character_count": 727,\n  "number_count": 0,\n  "numbers_found": []\n}', 'id': 'lc_b71fa999-3803-40c7-9aac-1530699dade4'}]
+
+Analysis:
+<think>
+Okay, let's start by understanding the user's query. They said "hi", which is pretty vague. But since I'm the Analyst Agent, I need to look at the retrieved chunks to provide a structured analysis.
+
+First, I'll check the chunks provided. Chunk 1 from sample.txt has a score of 0.3537 using the vector method. The text explains LangGraph, RAG, safety guardrails, LangSmith, and MCP. The user probably wants a summary of these points.
+
+I need to make sure I don't add any extra information beyond what's in the chunks. The user asked for a concise structured analysis, so I should break down each component mentioned. Let's list each term and its definition from the text.
+
+LangGraph is a framework for stateful AI workflows and agents with specific features. RAG is a pipeline process. Safety guardrails are about blocking unsafe requests. LangSmith is for observing and debugging applications. MCP is the Model Context Protocol for using external tools.
+
+Also, there's the MCP text statistics part. It has word count, character count, etc. I should include that as part of the analysis too.
+
+I need to structure this clearly. Maybe start with the main components, then the statistics. Use bullet points for clarity. Make sure each point is concise and only includes the facts from the chunk. Avoid any markdown formatting as per the instructions. Check that I'm not inventing any facts beyond what's provided. Alright, that should cover it.
+</think>
+
+**Structured Analysis of Retrieved Chunk:**  
+
+1. **LangGraph**  
+   - A framework for building stateful AI workflows and agents.  
+   - Features: Nodes, edges, shared state, conditional routing, persistence, streaming, interrupts, and multi-agent systems.  
+
+2. **RAG (Retrieval Augmented Generation)**  
+   - Pipeline steps: Load documents → Chunk → Embed → Store in vector database → Retrieve relevant chunks → Use LLM to generate grounded answers.  
+
+3. **Safety Guardrails**  
+   - Purpose: Block unsafe, off-topic, or prompt-injection style requests.  
+
+4. **LangSmith**  
+   - Tool for observing and debugging LangChain/LangGraph applications.  
+   - Uses traces, runs, metadata, and tags.  
+
+5. **MCP (Model Context Protocol)**  
+   - Enables AI applications to use external tools via a standardized interface.  
+
+6. **MCP Text Statistics**  
+   - Word count: 103  
+   - Character count: 727  
+   - Number count: 0  
+   - Numbers found: None  
+
+**Source Metadata:**  
+- File: `sample.txt`  
+- Retrieval score: 0.3537 (vector method)  
+- No additional context or claims beyond explicitly stated facts.
+[2026-06-09 12:22:43] Supervisor routed to Writer Agent.
+[2026-06-09 12:22:43] Writer Agent created draft answer.
+[2026-06-09 12:22:43] Supervisor routed to Safety Agent for output check.
+[2026-06-09 12:22:43] Output safety decision: flag. Low grounding score: 15.38%
+[2026-06-09 12:22:43] Supervisor requested one rewrite after output flag.
+[2026-06-09 12:22:44] Writer Agent created draft answer.
+[2026-06-09 12:22:44] Supervisor routed to Safety Agent for output check.
+[2026-06-09 12:22:44] Output safety decision: flag. Low grounding score: 17.24%
+[2026-06-09 12:22:44] Supervisor finalized workflow.
+[2026-06-09 12:22:44] Finalize saved answer and updated short-term memory.
+[2026-06-09 12:23:50] Supervisor routed to Safety Agent for input check.
+[2026-06-09 12:23:50] Safety passed input: Question appears document-related. Similarity score: 0.360
+[2026-06-09 12:23:50] Supervisor routed to Retriever Agent.
+[2026-06-09 12:23:50] Retriever Agent started parallel retrieval.
+[2026-06-09 12:23:50] Keyword retriever completed.
+[2026-06-09 12:23:50] Vector retriever completed.
+[2026-06-09 12:23:50] Retriever merged 1 chunks.
+[2026-06-09 12:23:50] Supervisor routed to Analyst Agent.
+[2026-06-09 12:23:53] Analyst Agent completed.
+
+MCP Stats:
+[{'type': 'text', 'text': '{\n  "word_count": 103,\n  "character_count": 727,\n  "number_count": 0,\n  "numbers_found": []\n}', 'id': 'lc_35946966-1cf2-45c0-bf13-9dddc06511b2'}]
+
+Analysis:
+<think>
+Okay, let's tackle this. The user is asking about "blackchain." First, I need to check the provided chunks to see if there's any mention of it. Looking at Chunk 1 from sample.txt, the text talks about LangGraph, RAG, safety guardrails, LangSmith, and MCP. There's no mention of "blackchain" here. The score is 0.3602, which might indicate some relevance, but the content doesn't include the term. The other chunks aren't provided, so maybe there's a chance another chunk could have info, but based on what's given, there's nothing. The user might be referring to something else, like blockchain, but that's not in the chunks either. Since the task is to use the retrieved chunks and not invent facts, I have to state that there's no information on blackchain in the provided data. Need to make sure I don't add any assumptions beyond what's in the chunks. Also, check if there's any possible typo or alternative spelling, but "blackchain" doesn't match anything here. So the conclusion is that the term isn't present in the given sources.
+</think>
+
+**Analysis of "blackchain" in Retrieved Chunks:**
+
+- **Term Presence:** The term "blackchain" is not explicitly mentioned in the provided chunks.  
+- **Relevant Context:** The chunks discuss AI/ML concepts like **LangGraph**, **RAG (Retrieval Augmented Generation)**, **MCP (Model Context Protocol)**, and **safety guardrails**, but none reference "blackchain" or its definition.  
+- **Possible Interpretation:** If "blackchain" was intended as a typo (e.g., "blockchain"), the chunks still do not mention blockchain-related concepts.  
+- **Conclusion:** No information about "blackchain" is found in the retrieved data. The term remains undefined in the provided context.  
+
+**Recommendation:** Verify the term's spelling or provide additional sources for further analysis.
+[2026-06-09 12:23:53] Supervisor routed to Writer Agent.
+[2026-06-09 12:23:54] Writer Agent created draft answer.
+[2026-06-09 12:23:54] Supervisor routed to Safety Agent for output check.
+[2026-06-09 12:23:54] Output safety decision: flag. Low grounding score: 17.95%
+[2026-06-09 12:23:54] Supervisor requested one rewrite after output flag.
+[2026-06-09 12:23:55] Writer Agent created draft answer.
+[2026-06-09 12:23:55] Supervisor routed to Safety Agent for output check.
+[2026-06-09 12:23:55] Output safety decision: flag. Low grounding score: 17.65%
+[2026-06-09 12:23:55] Supervisor finalized workflow.
+[2026-06-09 12:23:55] Finalize saved answer and updated short-term memory.

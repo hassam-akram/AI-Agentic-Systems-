@@ -1,0 +1,46 @@
+MCP-POWERED RESEARCH AGENT TRACE
+================================================================================
+Started at: 2026-06-06 08:28:51
+Research question: Explain how AI agents use tools, using local notes and search results.
+================================================================================
+
+Loaded MCP tools:
+- search_web
+- read_file
+[2026-06-06 08:28:53] PLANNER DECISION
+Action: read_file
+Action Input: {'path': 'ai_notes.txt'}
+TOOL CALL
+Tool: read_file
+Args: {'path': 'ai_notes.txt'}
+TOOL RESULT
+Tool: read_file
+Result:
+[{'type': 'text', 'text': 'Artificial intelligence helps systems perform tasks that normally require human intelligence.\nExamples include summarization, question answering, classification, planning, and tool use.\n\nAI agents can use tools to search, read files, call APIs, and make decisions step by step.', 'id': 'lc_ded71773-96f8-4eeb-97b2-c8b2ef56871b'}]
+[2026-06-06 08:28:56] PLANNER DECISION
+Action: read_file
+Action Input: {'path': 'langgraph_notes.txt'}
+TOOL CALL
+Tool: read_file
+Args: {'path': 'langgraph_notes.txt'}
+TOOL RESULT
+Tool: read_file
+Result:
+[{'type': 'text', 'text': 'LangGraph is useful for building stateful and controllable AI workflows.\nIt supports nodes, edges, conditional routing, loops, persistence, streaming, and human-in-the-loop patterns.\n\nLangGraph agents can use external tools and can be combined with MCP tools through langchain-mcp-adapters.', 'id': 'lc_47d607da-9e75-4caf-a985-863a5d47ca82'}]
+[2026-06-06 08:28:58] PLANNER DECISION
+Action: search_web
+Action Input: {'query': 'AI agents tool usage mechanisms'}
+TOOL CALL
+Tool: search_web
+Args: {'query': 'AI agents tool usage mechanisms'}
+TOOL RESULT
+Tool: search_web
+Result:
+[{'type': 'text', 'text': 'Result 1\nTitle: LangGraph Overview\nURL: https://langchain-ai.github.io/langgraph/\nSnippet: LangGraph is used to build stateful, multi-step AI agents and workflows with nodes, edges, state, persistence, and streaming.', 'id': 'lc_bc3c550c-66b9-43fb-b868-211489090283'}]
+[2026-06-06 08:29:00] PLANNER DECISION
+Action: final_answer
+Action Input: {}
+
+FINAL SYNTHESISED ANSWER
+================================================================================
+AI agents use tools through frameworks like LangGraph, which enable structured workflows with nodes, edges, and state management. Local notes indicate agents can perform tasks like searching, reading files, and API calls step-by-step. The search results confirm LangGraph's role in building stateful, multi-step agents that integrate external tools via adapters like langchain-mcp-adapters, allowing controlled execution of tool-based workflows.

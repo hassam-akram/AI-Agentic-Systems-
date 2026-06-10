@@ -1,0 +1,21 @@
+# Secrets and Environment Variables
+.env
+*.env
+final_fastapi_langgraph_project/.env
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE files
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+mcp[cli]
+langchain
+langgraph
+langchain-groq
+langchain-mcp-adapters
+python-dotenv
+typing-extensions

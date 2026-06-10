@@ -1,0 +1,12 @@
+LangGraph is a framework for building stateful AI workflows and agents.
+It uses nodes, edges, shared state, conditional routing, persistence, streaming, human-in-the-loop interrupts, and multi-agent patterns.
+
+RAG means Retrieval Augmented Generation.
+A RAG system loads documents, splits them into chunks, embeds those chunks, stores the embeddings, retrieves relevant chunks for a user question, and uses an LLM to generate an answer grounded in the retrieved context.
+
+Safety guardrails are checks that help prevent unsafe, off-topic, or policy-violating requests.
+Input guardrails check the user question before it reaches the LLM.
+Output guardrails check the LLM answer before it is returned to the user.
+
+LangSmith is an observability platform for LangChain and LangGraph applications.
+It helps developers inspect traces, runs, spans, metadata, tags, prompts, responses, tool calls, and errors.

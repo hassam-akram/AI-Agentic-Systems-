@@ -1,0 +1,22 @@
+[
+    {
+        "title": "AI in Education",
+        "snippet": "AI is used in education for personalized learning, automated grading, tutoring systems, and learning analytics."
+    },
+    {
+        "title": "AI in Healthcare",
+        "snippet": "AI helps healthcare through medical imaging, diagnosis support, patient triage, drug discovery, and hospital workflow optimization."
+    },
+    {
+        "title": "LangGraph Multi-Agent Systems",
+        "snippet": "LangGraph can coordinate multiple agents using nodes, edges, shared state, Command routing, and supervisor-style workflows."
+    },
+    {
+        "title": "Renewable Energy Trends",
+        "snippet": "Solar and wind power continue to grow globally due to falling costs, climate policy, and grid modernization."
+    },
+    {
+        "title": "Remote Work Productivity",
+        "snippet": "Remote work can improve flexibility and productivity, but it also creates challenges around communication, collaboration, and work-life boundaries."
+    }
+]

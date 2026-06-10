@@ -1,0 +1,108 @@
+FULL GRAPH STREAM TRACE
+
+
+{
+  "load_and_prepare_text": {
+    "raw_text": "Artificial intelligence is changing how businesses work. \nCompanies are using AI to summarize documents, answer customer questions, and automate repetitive tasks. \nThis creates many benefits, but it also raises concerns about data privacy, job changes, and responsible use.",
+    "prepared_text": "Artificial intelligence is changing how businesses work. Companies are using AI to summarize documents, answer customer questions, and automate repetitive tasks. This creates many benefits, but it also raises concerns about data privacy, job changes, and responsible use.",
+    "trace": [
+      "2026-06-06 06:29:16 | load_and_prepare_text | Loaded and prepared document. Characters used: 271"
+    ]
+  }
+}
+{
+  "generate_summary": {
+    "summary": "Here are 6 bullet points summarizing the document:\n\n* Artificial intelligence (AI) is changing the way businesses operate.\n* Companies are using AI for tasks such as summarizing documents and answering customer questions.\n* AI is also being used to automate repetitive tasks, making work more efficient.\n* The use of AI in businesses creates many benefits, such as increased productivity.\n* However, it also raises concerns about data privacy and how companies handle sensitive information.\n* Additionally, the use of AI may lead to job changes and raises questions about responsible use of this technology.",
+    "trace": [
+      "2026-06-06 06:29:17 | generate_summary | Summary generated."
+    ]
+  }
+}
+{
+  "analyse_sentiment": {
+    "sentiment": "Here's the sentiment analysis of the document:\n\n* Overall sentiment: Neutral\n* Confidence: Medium\n* Short reason: The document presents both benefits and concerns related to AI, balancing positive and negative aspects without taking a clear stance.\n* Emotional tone: Cautionary - The text acknowledges the potential advantages of AI but also expresses a sense of caution and awareness about the potential drawbacks, indicating a thoughtful and measured approach to the topic.",
+    "trace": [
+      "2026-06-06 06:29:17 | analyse_sentiment | Sentiment analysis completed."
+    ]
+  }
+}
+{
+  "extract_key_topics": {
+    "key_topics": "Here are the extracted key topics:\n\n**Main Topics:**\n1. Business Applications of AI\n2. Benefits of AI\n3. Concerns about AI\n\n**Important Keywords:**\n- Artificial Intelligence (AI)\n- Automation\n- Data Privacy\n- Job Changes\n- Responsible Use\n\n**One-line Explanation for each topic:**\n1. **Business Applications of AI**: Companies are utilizing AI for various tasks such as document summarization and customer query handling.\n2. **Benefits of AI**: AI brings numerous advantages, including increased efficiency and automation of repetitive tasks.\n3. **Concerns about AI**: The use of AI raises concerns about data privacy, potential job losses, and the need for responsible AI implementation.",
+    "trace": [
+      "2026-06-06 06:29:17 | extract_key_topics | Key topics extracted."
+    ]
+  }
+}
+{
+  "merge_report": {
+    "final_report": "PARALLEL DOCUMENT ANALYSIS REPORT\n\n\nGenerated At:\n2026-06-06 06:29:17\n\nInput File:\nsample.txt\n\n1. SUMMARY\nHere are 6 bullet points summarizing the document:\n\n* Artificial intelligence (AI) is changing the way businesses operate.\n* Companies are using AI for tasks such as summarizing documents and answering customer questions.\n* AI is also being used to automate repetitive tasks, making work more efficient.\n* The use of AI in businesses creates many benefits, such as increased productivity.\n* However, it also raises concerns about data privacy and how companies handle sensitive information.\n* Additionally, the use of AI may lead to job changes and raises questions about responsible use of this technology.\n\n\n2. KEY TOPICS\nHere are the extracted key topics:\n\n**Main Topics:**\n1. Business Applications of AI\n2. Benefits of AI\n3. Concerns about AI\n\n**Important Keywords:**\n- Artificial Intelligence (AI)\n- Automation\n- Data Privacy\n- Job Changes\n- Responsible Use\n\n**One-line Explanation for each topic:**\n1. **Business Applications of AI**: Companies are utilizing AI for various tasks such as document summarization and customer query handling.\n2. **Benefits of AI**: AI brings numerous advantages, including increased efficiency and automation of repetitive tasks.\n3. **Concerns about AI**: The use of AI raises concerns about data privacy, potential job losses, and the need for responsible AI implementation.\n\n\n3. SENTIMENT ANALYSIS\n\nHere's the sentiment analysis of the document:\n\n* Overall sentiment: Neutral\n* Confidence: Medium\n* Short reason: The document presents both benefits and concerns related to AI, balancing positive and negative aspects without taking a clear stance.\n* Emotional tone: Cautionary - The text acknowledges the potential advantages of AI but also expresses a sense of caution and awareness about the potential drawbacks, indicating a thoughtful and measured approach to the topic.\n\n\n4. GRAPH EXECUTION TRACE\n\n2026-06-06 06:29:16 | load_and_prepare_text | Loaded and prepared document. Characters used: 271\n2026-06-06 06:29:17 | analyse_sentiment | Sentiment analysis completed.\n2026-06-06 06:29:17 | extract_key_topics | Key topics extracted.\n2026-06-06 06:29:17 | generate_summary | Summary generated.\n2026-06-06 06:29:17 | merge_report | Final report merged and printed.\n\nEND OF REPORT",
+    "trace": [
+      "2026-06-06 06:29:17 | merge_report | Final report merged and printed."
+    ]
+  }
+}
+
+FINAL MERGED REPORT
+
+
+PARALLEL DOCUMENT ANALYSIS REPORT
+
+
+Generated At:
+2026-06-06 06:29:17
+
+Input File:
+sample.txt
+
+1. SUMMARY
+Here are 6 bullet points summarizing the document:
+
+* Artificial intelligence (AI) is changing the way businesses operate.
+* Companies are using AI for tasks such as summarizing documents and answering customer questions.
+* AI is also being used to automate repetitive tasks, making work more efficient.
+* The use of AI in businesses creates many benefits, such as increased productivity.
+* However, it also raises concerns about data privacy and how companies handle sensitive information.
+* Additionally, the use of AI may lead to job changes and raises questions about responsible use of this technology.
+
+
+2. KEY TOPICS
+Here are the extracted key topics:
+
+**Main Topics:**
+1. Business Applications of AI
+2. Benefits of AI
+3. Concerns about AI
+
+**Important Keywords:**
+- Artificial Intelligence (AI)
+- Automation
+- Data Privacy
+- Job Changes
+- Responsible Use
+
+**One-line Explanation for each topic:**
+1. **Business Applications of AI**: Companies are utilizing AI for various tasks such as document summarization and customer query handling.
+2. **Benefits of AI**: AI brings numerous advantages, including increased efficiency and automation of repetitive tasks.
+3. **Concerns about AI**: The use of AI raises concerns about data privacy, potential job losses, and the need for responsible AI implementation.
+
+
+3. SENTIMENT ANALYSIS
+
+Here's the sentiment analysis of the document:
+
+* Overall sentiment: Neutral
+* Confidence: Medium
+* Short reason: The document presents both benefits and concerns related to AI, balancing positive and negative aspects without taking a clear stance.
+* Emotional tone: Cautionary - The text acknowledges the potential advantages of AI but also expresses a sense of caution and awareness about the potential drawbacks, indicating a thoughtful and measured approach to the topic.
+
+
+4. GRAPH EXECUTION TRACE
+
+2026-06-06 06:29:16 | load_and_prepare_text | Loaded and prepared document. Characters used: 271
+2026-06-06 06:29:17 | analyse_sentiment | Sentiment analysis completed.
+2026-06-06 06:29:17 | extract_key_topics | Key topics extracted.
+2026-06-06 06:29:17 | generate_summary | Summary generated.
+2026-06-06 06:29:17 | merge_report | Final report merged and printed.
+
+END OF REPORT

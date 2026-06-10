@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LangGraph Multi-Agent Intelligence</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+<div class="app-shell">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">LG</div>
+            <div>
+                <h1>LangGraph AI</h1>
+                <p>Multi-Agent Intelligence</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Session</h2>
+            <label>User ID</label>
+            <input id="user_id" value="user1">
+
+            <label>Thread ID</label>
+            <input id="thread_id" value="chat1">
+
+            <button class="secondary" onclick="showHistory()">View History</button>
+            <button class="secondary" onclick="showMemories()">View Memories</button>
+        </div>
+
+        <div class="card">
+            <h2>Documents</h2>
+            <input type="file" id="file_input">
+            <button onclick="uploadFile()">Upload File</button>
+            <button class="secondary" onclick="reindex()">Reindex</button>
+            <p class="hint">Supported: PDF, TXT, CSV</p>
+        </div>
+
+        <div class="card">
+            <h2>Session Report</h2>
+            <button class="danger-soft" onclick="endSession()">Save Report</button>
+            <p class="hint">Creates a timestamped report in logs/.</p>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div>
+                <h2>Final FastAPI LangGraph Project</h2>
+                <p>RAG + Supervisor Agents + Safety + Memory + MCP + HITL</p>
+            </div>
+            <div class="status-pill" id="status">Ready</div>
+        </header>
+
+        <section class="agent-strip">
+            <div class="agent-card" id="agent-safety">
+                <span>🛡️</span>
+                <b>Safety</b>
+                <small>Guardrails</small>
+            </div>
+            <div class="agent-card" id="agent-retriever">
+                <span>🔎</span>
+                <b>Retriever</b>
+                <small>Chroma RAG</small>
+            </div>
+            <div class="agent-card" id="agent-analyst">
+                <span>📊</span>
+                <b>Analyst</b>
+                <small>MCP stats</small>
+            </div>
+            <div class="agent-card" id="agent-writer">
+                <span>✍️</span>
+                <b>Writer</b>
+                <small>Grounded answer</small>
+            </div>
+        </section>
+
+        <section class="chat-panel">
+            <div class="chat-header">
+                <h3>Conversation</h3>
+                <button class="secondary small-btn" onclick="clearScreen()">Clear Screen</button>
+            </div>
+
+            <div id="chat" class="chat-box">
+                <div class="bot-bubble">
+                    Upload documents or use the sample file, then ask a document-related question.
+                </div>
+            </div>
+
+            <div class="input-row">
+                <textarea id="message" rows="2" placeholder="Ask about your loaded documents..."></textarea>
+                <button onclick="sendMessage()">Send</button>
+            </div>
+
+            <div class="quick-actions">
+                <button class="chip" onclick="setPrompt('What is LangGraph?')">What is LangGraph?</button>
+                <button class="chip" onclick="setPrompt('Explain RAG from the documents.')">Explain RAG</button>
+                <button class="chip" onclick="setPrompt('What does the document say about safety guardrails?')">Safety guardrails</button>
+                <button class="chip" onclick="setPrompt('Draft and save this report about LangGraph.')">HITL approval test</button>
+            </div>
+        </section>
+    </main>
+</div>
+
+<div class="modal hidden" id="approval-modal">
+    <div class="modal-content">
+        <h2>Human Approval Required</h2>
+        <p class="hint">The graph paused before executing a high-stakes action.</p>
+
+        <label>Proposed Action</label>
+        <pre id="approval-action"></pre>
+
+        <label>Current Answer / Action Content</label>
+        <textarea id="approval-content" rows="8"></textarea>
+
+        <div class="modal-actions">
+            <button onclick="submitApproval('yes')">Approve</button>
+            <button class="secondary" onclick="submitApproval('edit')">Approve Edited</button>
+            <button class="danger" onclick="submitApproval('reject')">Reject</button>
+        </div>
+    </div>
+</div>
+
+<script src="/static/js/app.js"></script>
+</body>
+</html>
