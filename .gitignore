@@ -1,21 +1,12 @@
-# Secrets and Environment Variables
+# Ignore any .env file anywhere in the repository tree
+**/.env
 .env
 *.env
-final_fastapi_langgraph_project/.env
 
 # Python virtual environments
-venv/
-.venv/
-env/
-ENV/
+**/venv/
+**/.venv/
 
-# Python cache files
-__pycache__/
+# Python caches
+**/__pycache__/
 *.pyc
-*.pyo
-*.pyd
-.pytest_cache/
-
-# IDE files
-.vscode/
-.idea/
